@@ -1,4 +1,4 @@
-import React, { forwardRef } from 'react';
+import { forwardRef } from 'react';
 import { MdOutlineArrowOutward } from "react-icons/md";
 
 const Slide = forwardRef(({ data }, ref) => {

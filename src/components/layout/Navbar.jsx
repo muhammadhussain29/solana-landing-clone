@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { IoIosArrowDown } from "react-icons/io";
 import { CiSearch } from "react-icons/ci";
 import { CiGlobe } from "react-icons/ci";
@@ -128,21 +128,6 @@ const Navbar = () => {
       document.removeEventListener("mousedown", handleClickOutside);
     };
   }, []);
-
-  const [expandedSections, setExpandedSections] = useState({
-    developers: true,
-    tutorials: true,
-    solutions: false,
-    network: false,
-    community: false
-  });
-
-  const toggleSection = (section) => {
-    setExpandedSections(prev => ({
-      ...prev,
-      [section]: !prev[section]
-    }));
-  };
 
   const [isSearch, setIsSearch] = useState(false)
 
@@ -279,7 +264,7 @@ const Navbar = () => {
         <div className="absolute -bottom-20 -right-20 w-52 h-52 bg-fuchsia-400/10 rounded-full blur-2xl z-0" />
 
         <ul className='space-y-5' >
-          {navItems.map((item, index) => (
+          {navItems.map((item) => (
             <li key={item.title} className={`space-x-1 relative`}>
               <div
                 className={`flex lg:hidden cursor-pointer items-center justify-between gap-px text-lg`}

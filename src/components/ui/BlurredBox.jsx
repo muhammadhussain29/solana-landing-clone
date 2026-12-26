@@ -1,5 +1,3 @@
-import React from 'react'
-
 const BlurredBox = () => {
     return (
         <div className="relative my-20 xl:px-44 lg:px-20 px-4">

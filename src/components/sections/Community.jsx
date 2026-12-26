@@ -1,5 +1,4 @@
-import React from 'react'
-import StatsBox from './StatsBox'
+import StatsBox from '../ui/StatsBox'
 
 const Community = () => {
   return (

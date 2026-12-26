@@ -1,5 +1,4 @@
-import React from 'react'
-import CaseBox from '../components/CaseBox';
+import CaseBox from '../ui/CaseBox';
 import { MdOutlineArrowForward } from "react-icons/md";
 
 const CaseStudySection = () => {

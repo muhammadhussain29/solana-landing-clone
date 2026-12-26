@@ -1,12 +1,11 @@
-import React from 'react'
-import Community from '../components/Community';
-import SliderSection from '../components/SliderSection';
-import HeroSection from '../components/HeroSection';
-import LiveDataSection from '../components/LiveDataSection';
-import CaseStudySection from '../components/CaseStudySection';
-import GrowthSection from '../components/GrowthSection';
-import BlurredBox from '../components/BlurredBox';
-import GallerySlider from '../components/GallerySlider';
+import Community from '../components/sections/Community';
+import SliderSection from '../components/sections/SliderSection';
+import HeroSection from '../components/sections/HeroSection';
+import LiveDataSection from '../components/sections/LiveDataSection';
+import CaseStudySection from '../components/sections/CaseStudySection';
+import GrowthSection from '../components/sections/GrowthSection';
+import BlurredBox from '../components/ui/BlurredBox';
+import GallerySlider from '../components/sections/GallerySlider';
 
 const Home = () => {
     return (

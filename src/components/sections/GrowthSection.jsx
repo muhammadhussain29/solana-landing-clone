@@ -1,5 +1,5 @@
-import React, { useState } from 'react'
-import GrowthBox from './GrowthBox';
+import { useState } from 'react'
+import GrowthBox from '../ui/GrowthBox';
 
 const GrowthSection = () => {
 

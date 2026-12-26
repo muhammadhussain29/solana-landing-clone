@@ -1,107 +1,61 @@
-# 🔮 Solana Landing Page Clone
+# Solana landing page clone
 
-A responsive and animated clone of the [official Solana website](https://solana.com/) landing page built using **React**, **Tailwind CSS**, **GSAP**, and **React Icons**. This project demonstrates clean UI development, animation handling, and component-based architecture.
+A copy of the [solana.com](https://solana.com/) landing page, built to practise layout and animation in React.
 
+**[Live demo](https://muhammadhussain29.github.io/solana-landing-clone/)**
 
-## 🧑‍💻 Live Preview
+![The full landing page](Preview/preview.jpg)
 
-> [Check Live Demo](https://muhammadhussain29.github.io/solana-landing-clone/) <!-- Replace with your deployment link (e.g., Vercel/Netlify/Render) -->
+## Features
 
----
+- Navbar with dropdowns on desktop, an animated menu on phones and a search panel
+- News slider with arrows, dots and autoplay
+- Community, network data, case study and growth sections
+- Animations made with GSAP
+- Works on phones and desktops
 
-## 🚀 Features
+The numbers in the network data section are fixed sample values, and the transaction counter only counts up in the browser.
 
-- Full landing page clone of Solana.com
-- Built with reusable React components
-- Smooth and modern animations using GSAP
-- Responsive design for all screen sizes
-- Utility-first styling with Tailwind CSS
-- Iconography using React Icons
+## Built with
 
----
+React 19, Vite, Tailwind CSS 4, GSAP and React Icons.
 
-## 📁 Folder Structure
+## Run it locally
 
-```
-src/
-├── assets/                 # Images, icons, and other static assets
-├── components/             # All individual UI sections
-│   ├── Navbar.jsx
-│   ├── HeroSection.jsx
-│   ├── SliderSection.jsx
-│   ├── Slide.jsx
-│   ├── Community.jsx
-│   ├── LiveDataSection.jsx
-│   ├── CaseStudySection.jsx
-│   ├── GrowthSection.jsx
-│   ├── GallerySlider.jsx
-│   ├── BlurredBox.jsx
-│   ├── StatsBox.jsx
-│   ├── CaseBox.jsx
-│   ├── GrowthBox.jsx
-├── fonts/                  # Custom fonts 
-├── pages/
-│   └── Home.jsx            # Main content page
-├── App.jsx                 # Entry point for all components
-├── main.jsx                # React DOM rendering
-├── index.css               # Tailwind + global styles
-```
-
----
-
-## 🛠️ Tech Stack
-
-- [React](https://reactjs.org/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [GSAP (GreenSock)](https://greensock.com/gsap/)
-- [React Icons](https://react-icons.github.io/react-icons/)
-- [Vite](https://vitejs.dev/) for lightning-fast development
-
----
-
-## ⚙️ Installation & Usage
-
-### 1. Clone the repository
+You need Node.js 20 or newer.
 
 ```bash
 git clone https://github.com/muhammadhussain29/solana-landing-clone.git
 cd solana-landing-clone
-```
-
-### 2. Install dependencies
-
-```bash
 npm install
-```
-
-### 3. Start the development server
-
-```bash
 npm run dev
 ```
 
-Your site should now be running at `http://localhost:5173/`
+Vite prints the address, usually `http://localhost:5173/solana-landing-clone/`.
 
----
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts the development server |
+| `npm run build` | Builds the site into `dist` |
+| `npm run preview` | Serves the build |
+| `npm run lint` | Runs ESLint |
+| `npm run deploy` | Builds and publishes to GitHub Pages |
 
-## 📷 Screenshots
+## Project structure
 
-### 🔹 Full Page
-![Solana Landing Clone](/Preview/preview.jpg) 
+```
+src/
+├── components/
+│   ├── layout/     Navbar, search panel and footer
+│   ├── sections/   The sections of the page
+│   └── ui/         Cards and boxes used by the sections
+├── fonts/
+├── pages/Home.jsx
+└── index.css
+```
 
----
+## Author
 
-## 🧑‍🎓 Author
+[Muhammad Hussain](https://www.linkedin.com/in/muhammad-hussain-mughal-213069248/)
 
-**Muhammad Hussain Mughal**  
-🎓 CS Student | 💻 Front-End Developer  
-
-[LinkedIn](https://www.linkedin.com/in/muhammad-hussain-mughal-213069248/)  
-
----
-
-## 📄 License
-
-This project is for educational and portfolio use only. Not affiliated with Solana.
-
----
+This project is for learning only and isn't affiliated with the Solana Foundation. The Solana name, logo and images belong to their owners.

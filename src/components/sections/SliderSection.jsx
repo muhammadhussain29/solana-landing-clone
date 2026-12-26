@@ -1,6 +1,6 @@
-import React, { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
-import Slide from './Slide';
+import Slide from '../ui/Slide';
 import gsap from 'gsap';
 
 const SliderSection = () => {
@@ -72,6 +72,8 @@ const SliderSection = () => {
         return () => {
             stopAutoplay(); // clear interval on unmount
         };
+        // Runs once: the slides are placed by hand from here on.
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     const slideNext = () => {
@@ -131,7 +133,6 @@ const SliderSection = () => {
         if (targetIndex < activeIndex && activeIndex === 0) return;
 
         const container = containerRef.current;
-        const totalSlides = slidesData.length;
         const slides = container.children;
 
         let steps = Math.abs(targetIndex - activeIndex);

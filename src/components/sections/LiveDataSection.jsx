@@ -1,5 +1,4 @@
-import React from 'react'
-import LiveDataCard from '../components/LiveDataCard';
+import LiveDataCard from '../ui/LiveDataCard';
 
 const LiveDataSection = () => {
     return (

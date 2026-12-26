@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { MdOutlineArrowForward } from "react-icons/md";
 
 const LiveDataCard = ({heading, number, txt, numTxt, color, isButton=false, buttonTxt=""}) => {
@@ -11,7 +11,7 @@ const LiveDataCard = ({heading, number, txt, numTxt, color, isButton=false, butt
     }, 1);
 
     return () => clearInterval(interval); // Cleanup on unmount
-  }, [100, 1]);
+  }, []);
 
   return (
     <div  className="bg-black/50 w-full backdrop-blur-sm px-8 py-6 rounded text-[rgb(157,157,174)]">

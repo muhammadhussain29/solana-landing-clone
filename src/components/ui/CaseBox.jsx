@@ -1,4 +1,3 @@
-import React from 'react';
 import { MdOutlineArrowForward } from "react-icons/md";
 
 const CaseBox = ({ image, title, heading, txt, isFirstOne = false, headingSize = "text-[42px]" }) => {

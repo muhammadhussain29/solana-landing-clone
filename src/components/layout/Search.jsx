@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { CiSearch } from "react-icons/ci";
 import { BsStars } from "react-icons/bs";
 import { AiOutlineEnter } from "react-icons/ai";
@@ -24,7 +24,7 @@ const Search = ({ isSearch, setIsSearch }) => {
 
         document.addEventListener('mousedown', handleClickOutside);
         return () => document.removeEventListener('mousedown', handleClickOutside);
-    }, [isSearch]);
+    }, [isSearch, setIsSearch]);
 
     useEffect(() => {
         if (isSearch) {

@@ -1,5 +1,3 @@
-import React from 'react'
-
 const Stats = ({color, txt, number}) => {
     return (
         <div>
